@@ -80,33 +80,40 @@ emailjs.sendForm(
     { icon: Mail, href: 'mailto:swapnilfuse85@gmail.com', label: 'Email' }
   ];  
 
-  const projects = [
-    {
-      title: 'Daily Dose Of Engineering',
-      description: 'A web app providing short notes for engineering students, covering DBMS, OOP, DSA, and more. Useful for IT professionals and students.',
-      tech: ['React', 'Node.js', 'Tailwind CSS'],
-      image: 'https://i.pinimg.com/736x/24/33/9f/24339f8144d48b5b30ba588ca13d4825.jpg',
-      github: 'https://github.com/SWAPNIL-9309/dd-engineering',
-      live: 'https://swapnil-9309.github.io/dd-engineering/'
-    },
-    {
-      title: 'Location Based Event Finder',
-      description: 'A web app that help user find events happening around them based on their Location.',
-      tech: ['Reactjs' ,'Nodejs' , 'Tailwind CSS'],
-      image:'https://img.freepik.com/free-vector/flat-prom-background_23-2149365647.jpg?semt=ais_hybrid&w=740&q=80',
-      github: '#',
-      live: 'https://event-findr.vercel.app/'
-    },
-   
-    {
-      title: 'Portfolio Website',
-      description: 'Responsive portfolio website showcasing modern design principles, smooth animations, and optimal performance.',
-      tech: ['React', 'Vite', 'Tailwind CSS'],
-      image: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=250&fit=crop',
-      github: '#',
-      live: '#'
-    }
-  ];
+ const projects = [
+  {
+    title: 'SinkedIn',
+    description: 'A failure-sharing platform where users can share their failures, learn from others, and connect through real experiences.',
+    tech: ['React', 'Node.js', 'Express.js', 'MongoDB'],
+    image: 'https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=400&h=250&fit=crop',
+    github: 'https://github.com/SWAPNIL-9309/Sinkedin-2',
+    live: 'https://sinkedin-2.vercel.app/'
+  },
+  {
+    title: 'Daily Dose Of Engineering',
+    description: 'A web app providing short notes for engineering students, covering DBMS, OOP, DSA, and more. Useful for IT professionals and students.',
+    tech: ['React', 'Node.js', 'Tailwind CSS'],
+    image: 'https://i.pinimg.com/736x/24/33/9f/24339f8144d48b5b30ba588ca13d4825.jpg',
+    github: 'https://github.com/SWAPNIL-9309/dd-engineering',
+    live: 'https://swapnil-9309.github.io/dd-engineering/'
+  },
+  {
+    title: 'Location Based Event Finder',
+    description: 'A web app that helps users find events happening around them based on their location.',
+    tech: ['React.js', 'Node.js', 'Tailwind CSS'],
+    image: 'https://img.freepik.com/free-vector/flat-prom-background_23-2149365647.jpg?semt=ais_hybrid&w=740&q=80',
+    github: '#',
+    live: 'https://event-findr.vercel.app/'
+  },
+  {
+    title: 'Portfolio Website',
+    description: 'Responsive portfolio website showcasing modern design principles, smooth animations, and optimal performance.',
+    tech: ['React', 'Vite', 'Tailwind CSS'],
+    image: 'https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=400&h=250&fit=crop',
+    github: '#',
+    live: '#'
+  }
+];
 
   const skills = [
      { name: 'HTML', icon: Code, color: 'from-orange-500 to-red-500' },
@@ -189,48 +196,144 @@ emailjs.sendForm(
         </div>
       </section>
 
-      {/* About Section */}
-      <section id="about" className="py-24 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className={`grid md:grid-cols-2 gap-12 items-center transform transition-all duration-1000 ${
-            isVisible.about ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
-          }`}>
-            <div>
-              <h2 className="text-4xl font-bold text-slate-800 mb-6">About Me</h2>
-              <p className="text-lg text-slate-600 mb-6 leading-relaxed">
-               I am a passionate Frontend Web Developer with a strong foundation in HTML, CSS, JavaScript, React, and Tailwind CSS.
+{/* About Section */}
+<section id="about" className="py-24 px-4 sm:px-6 bg-slate-50">
+  <div className="max-w-6xl mx-auto">
 
+    {/* Section Heading */}
+    <div
+      className={`text-center mb-16 transform transition-all duration-1000 ${
+        isVisible.about
+          ? 'translate-y-0 opacity-100'
+          : 'translate-y-10 opacity-0'
+      }`}
+    >
+      <p className="text-sm font-bold uppercase tracking-[0.25em] text-blue-600 mb-3">
+        Get to know me
+      </p>
+      <h2 className="text-4xl md:text-5xl font-extrabold text-slate-800">
+        About <span className="text-blue-600">Me</span>
+      </h2>
+      <div className="w-20 h-1 bg-blue-600 rounded-full mx-auto mt-5"></div>
+    </div>
 
-I am pursuing my education in Information Technology from International Institute of Information Technology , where I am developing a solid understanding of Data Structures, Algorithms, and Software Development. My academic background helps me build efficient, scalable, and user-friendly web applications.
+    {/* Main Content */}
+    <div
+      className={`grid md:grid-cols-2 gap-12 lg:gap-20 items-center transform transition-all duration-1000 ${
+        isVisible.about
+          ? 'translate-y-0 opacity-100'
+          : 'translate-y-10 opacity-0'
+      }`}
+    >
 
-Passion for Coding
-I love solving complex problems through code and creating engaging web experiences. Whether it's designing responsive UI or optimizing performance, I strive to build clean, maintainable, and high-quality software solutions.
-              </p>
-              <p className="text-lg text-slate-600 mb-8 leading-relaxed">
-               
-              </p>
-              <div className="flex gap-4">
-                <span className="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-semibold">React</span>
-                <span className="bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-semibold">Node.js</span>
-              
-              </div>
-            </div>
-            <div className="flex justify-center">
-              <div className="relative">
-                <div className="w-80 h-80 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full p-1">
-                  <img 
-                    src={logo} 
-                    alt="Profile"
-                    className="w-full h-full rounded-full object-cover"
-                  />
-                </div>
-                <div className="absolute -top-4 -right-4 w-24 h-24 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-full animate-pulse"></div>
-                <div className="absolute -bottom-4 -left-4 w-16 h-16 bg-gradient-to-br from-green-400 to-blue-500 rounded-full animate-bounce"></div>
-              </div>
-            </div>
-          </div>
+      {/* Text Content */}
+      <div>
+        <h3 className="text-2xl md:text-3xl font-bold text-slate-800 mb-6 leading-snug">
+          Hey, I'm a <span className="text-blue-600">Software Developer</span>
+        </h3>
+
+        <p className="text-base md:text-lg text-slate-600 mb-5 leading-8">
+          I am a passionate Software Developer with a strong foundation in
+          HTML, CSS, JavaScript, React.js, Tailwind CSS, Node.js, Express.js,
+          and MongoDB.
+        </p>
+
+        <p className="text-base md:text-lg text-slate-600 mb-5 leading-8">
+          I completed my degree in Information Technology from the
+          International Institute of Information Technology, Pune, in 2026.
+          I have a solid understanding of Data Structures, Algorithms,
+          Object-Oriented Programming, and Software Development.
+        </p>
+
+        <p className="text-base md:text-lg text-slate-600 mb-8 leading-8">
+          I enjoy building full-stack web applications, developing REST APIs,
+          and creating efficient, scalable, and user-friendly solutions.
+        </p>
+
+        {/* Passion for Coding */}
+        <div className="border-l-4 border-blue-600 pl-5 mb-8">
+          <h4 className="text-xl font-bold text-slate-800 mb-3">
+            Passion for <span className="text-blue-600">Coding</span>
+          </h4>
+
+          <p className="text-base text-slate-600 leading-8">
+            I love solving problems through code and continuously learning
+            new technologies. I focus on writing clean, maintainable code
+            and building responsive user interfaces and reliable backend
+            solutions. I am always eager to improve my skills and take on
+            new challenges as a software developer.
+          </p>
         </div>
-      </section>
+
+        {/* Technology Tags */}
+        <div className="flex flex-wrap gap-3">
+          {[
+            'React.js',
+            'JavaScript',
+            'Node.js',
+            'Express.js',
+            'MongoDB',
+            'Tailwind CSS'
+          ].map((skill) => (
+            <span
+              key={skill}
+              className="px-4 py-2 rounded-full text-sm font-semibold
+              bg-blue-50 text-blue-700 border border-blue-100
+              hover:bg-blue-600 hover:text-white hover:border-blue-600
+              transition-all duration-300 cursor-default"
+            >
+              {skill}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* Profile Image */}
+      <div className="flex justify-center mt-6 md:mt-0">
+        <div className="relative group">
+
+          {/* Decorative Background */}
+          <div className="absolute inset-0 bg-gradient-to-br
+          from-blue-500 to-purple-600 rounded-3xl rotate-6
+          group-hover:rotate-3 transition-transform duration-500">
+          </div>
+
+          {/* Image Container */}
+          <div className="relative w-64 h-72 sm:w-80 sm:h-96
+          rounded-3xl overflow-hidden border-4 border-white
+          shadow-2xl bg-slate-200">
+            <img
+              src={logo}
+              alt="Software Developer Profile"
+              loading="lazy"
+              className="w-full h-full object-cover
+              group-hover:scale-105 transition-transform duration-500"
+            />
+          </div>
+
+          {/* Floating Badge */}
+          <div className="absolute -bottom-5 -left-5 bg-white
+          rounded-2xl shadow-xl px-5 py-4 border border-slate-100">
+            <p className="text-2xl font-extrabold text-blue-600">
+              2026
+            </p>
+            <p className="text-sm text-slate-500 font-medium">
+              IT Graduate
+            </p>
+          </div>
+
+          {/* Decorative Circle */}
+          <div className="absolute -top-5 -right-5 w-16 h-16
+          bg-yellow-400 rounded-2xl -z-10 opacity-80">
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 
       {/* Projects Section */}
       <section id="projects" className="py-24 px-4 bg-slate-50">
