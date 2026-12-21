@@ -3,7 +3,7 @@ import emailjs from "emailjs-com";
 import logo from './assets/pfp.jpg'; 
 import student from './assets/student.jpg';
 import event from './assets/event.png';
-import { Github, Linkedin, Mail, Twitter, ExternalLink, Code, Palette, Database,  Braces, Cpu, Layers,Smartphone, ArrowRight, Send } from 'lucide-react';
+import { Github, Linkedin, Mail, Twitter, ExternalLink, Code, Palette, Database, Braces, Cpu, Layers, Smartphone, ArrowRight, Send, Download, Briefcase } from 'lucide-react';
 
 const Portfolio = () => {
   const [activeSection, setActiveSection] = useState('hero');
@@ -116,13 +116,28 @@ emailjs.sendForm(
 ];
 
   const skills = [
-     { name: 'HTML', icon: Code, color: 'from-orange-500 to-red-500' },
-  { name: 'CSS', icon: Palette, color: 'from-blue-500 to-cyan-500' },
-  { name: 'JavaScript', icon: Braces, color: 'from-yellow-400 to-orange-500' },
-  { name: 'React.js', icon: Layers, color: 'from-sky-500 to-blue-600' },
-  { name: 'Node.js', icon: Database, color: 'from-green-500 to-emerald-600' },
-  { name: 'C++', icon: Cpu, color: 'from-indigo-500 to-purple-600' },
-  { name: 'DSA', icon: Code, color: 'from-pink-500 to-rose-500' }
+    { name: 'Python', icon: Code, color: 'from-yellow-500 to-blue-500' },
+    { name: 'C++', icon: Cpu, color: 'from-indigo-500 to-purple-600' },
+    { name: 'JavaScript', icon: Braces, color: 'from-yellow-400 to-orange-500' },
+    { name: 'HTML', icon: Code, color: 'from-orange-500 to-red-500' },
+    { name: 'CSS', icon: Palette, color: 'from-blue-500 to-cyan-500' },
+    { name: 'React.js', icon: Layers, color: 'from-sky-500 to-blue-600' },
+    { name: 'Tailwind CSS', icon: Palette, color: 'from-cyan-500 to-blue-600' },
+    { name: 'Node.js', icon: Database, color: 'from-green-500 to-emerald-600' },
+    { name: 'Express.js', icon: Database, color: 'from-slate-500 to-slate-700' },
+    { name: 'REST APIs', icon: Braces, color: 'from-blue-500 to-indigo-600' },
+    { name: 'MySQL', icon: Database, color: 'from-blue-600 to-cyan-500' },
+    { name: 'MongoDB', icon: Database, color: 'from-green-600 to-emerald-500' },
+    { name: 'Git', icon: Code, color: 'from-orange-500 to-red-500' },
+    { name: 'GitHub', icon: Github, color: 'from-slate-700 to-slate-900' },
+    { name: 'VS Code', icon: Code, color: 'from-blue-500 to-sky-600' },
+    { name: 'Object-Oriented Programming', icon: Layers, color: 'from-purple-500 to-indigo-600' },
+    { name: 'Data Structures & Algorithms', icon: Cpu, color: 'from-pink-500 to-rose-500' },
+    { name: 'Software Design Principles', icon: Layers, color: 'from-violet-500 to-purple-600' },
+    { name: 'Debugging', icon: Code, color: 'from-amber-500 to-orange-600' },
+    { name: 'Version Control', icon: Github, color: 'from-slate-600 to-blue-700' },
+    { name: 'Agile', icon: Layers, color: 'from-teal-500 to-emerald-600' },
+    { name: 'Problem Solving', icon: Cpu, color: 'from-pink-500 to-purple-600' }
   ];
 
   return (
@@ -142,21 +157,40 @@ emailjs.sendForm(
       </div>
 
       {/* Navigation */}
-      <nav className="fixed top-8 left-1/2 transform -translate-x-1/2 z-40 bg-white/80 backdrop-blur-md rounded-full px-8 py-4 shadow-lg border border-white/20">
-        <div className="flex gap-8">
-          {[ 'about', 'projects', 'skills', 'contact'].map((section) => (
+      <nav className="fixed top-4 sm:top-8 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-1.5rem)] sm:w-auto max-w-full bg-white/90 backdrop-blur-md rounded-full px-4 sm:px-6 py-3 shadow-lg border border-white/20">
+        <div className="flex items-center justify-center gap-3 sm:gap-6 flex-wrap">
+          {[ 'about', 'projects', 'internship', 'skills', 'contact'].map((section) => (
             <button
               key={section}
               onClick={() => scrollToSection(section)}
-              className={`capitalize font-medium transition-all duration-300 ${
-                activeSection === section 
-                  ? 'text-blue-600 scale-110' 
+              className={`capitalize text-xs sm:text-sm font-medium whitespace-nowrap transition-all duration-300 ${
+                activeSection === section
+                  ? 'text-blue-600 scale-110'
                   : 'text-slate-600 hover:text-blue-600'
               }`}
             >
               {section}
             </button>
           ))}
+          <a
+            href={`${import.meta.env.BASE_URL}resume.pdf`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-600 hover:text-purple-600 whitespace-nowrap transition-all duration-300"
+            aria-label="View resume in a new tab"
+          >
+            Resume
+            <ExternalLink size={15} />
+          </a>
+          <a
+            href={`${import.meta.env.BASE_URL}resume.pdf`}
+            download="Swapnil_Fuse_Resume.pdf"
+            className="inline-flex items-center justify-center w-8 h-8 rounded-full bg-blue-50 text-blue-600 hover:bg-blue-600 hover:text-white transition-all duration-300"
+            aria-label="Download resume"
+            title="Download resume"
+          >
+            <Download size={16} />
+          </a>
         </div>
       </nav>
 
@@ -394,6 +428,49 @@ emailjs.sendForm(
         </div>
       </section>
 
+      {/* Internship Section */}
+      <section id="internship" className="py-24 px-4 bg-slate-50">
+        <div className="max-w-6xl mx-auto">
+          <div className={`text-center mb-16 transform transition-all duration-1000 ${
+            isVisible.internship ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
+          }`}>
+            <p className="text-sm font-bold uppercase tracking-[0.25em] text-blue-600 mb-3">Professional Experience</p>
+            <h2 className="text-4xl md:text-5xl font-extrabold text-slate-800">
+              Internship <span className="text-blue-600">Experience</span>
+            </h2>
+            <div className="w-20 h-1 bg-blue-600 rounded-full mx-auto mt-5"></div>
+            <p className="text-lg text-slate-600 max-w-2xl mx-auto mt-6">
+              Practical experience collaborating with a team to build and improve a real-world corporate website.
+            </p>
+          </div>
+
+          <div className={`max-w-4xl mx-auto bg-white rounded-2xl p-8 md:p-10 shadow-lg hover:shadow-2xl transition-all duration-500 transform ${
+            isVisible.internship ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
+          }`}>
+            <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-5 mb-7">
+              <div className="flex items-start gap-4">
+                <div className="w-14 h-14 shrink-0 bg-gradient-to-br from-blue-500 to-purple-600 rounded-2xl flex items-center justify-center">
+                  <Briefcase size={27} className="text-white" />
+                </div>
+                <div>
+                  <h3 className="text-2xl font-bold text-slate-800">Software Developer Intern</h3>
+                  <p className="text-lg font-semibold text-blue-600 mt-1">Zuciplast India Pvt. Ltd.</p>
+                </div>
+              </div>
+              <span className="self-start px-4 py-2 rounded-full text-sm font-semibold bg-blue-50 text-blue-700 border border-blue-100">
+                Jan 2026 – Jul 2026
+              </span>
+            </div>
+            <ul className="space-y-4 text-slate-600 leading-7">
+              <li className="flex gap-3"><span className="text-blue-600 font-bold">•</span>Collaborated with a cross-functional team to develop and maintain the company’s official corporate website.</li>
+              <li className="flex gap-3"><span className="text-blue-600 font-bold">•</span>Worked closely with designers and developers to implement business requirements and deliver user-focused features.</li>
+              <li className="flex gap-3"><span className="text-blue-600 font-bold">•</span>Improved website responsiveness, usability, and overall user experience across multiple devices.</li>
+              <li className="flex gap-3"><span className="text-blue-600 font-bold">•</span>Participated in testing, debugging, bug fixing, and deployment to help ensure a stable and reliable website.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* Skills Section */}
       <section id="skills" className="py-24 px-4">
         <div className="max-w-4xl mx-auto">
@@ -406,7 +483,7 @@ emailjs.sendForm(
             </p>
           </div>
           
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {skills.map((skill, index) => (
               <div
                 key={index}
